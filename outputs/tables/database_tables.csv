@@ -1,0 +1,8 @@
+﻿table_name,row_count,business_key,distinct_keys,duplicate_rows,null_key_rows,business_key_unique,declared_keys,declared_constraints,date_column,date_min,date_max,empty_industry
+bars,14496343,"security_id, trade_date",14496343,0,0,True,,,trade_date,2010-01-04,2026-09-24,
+security_master,5559,security_id,5559,0,0,True,,,list_date,1990-12-10,2026-09-22,
+trade_calendar,6111,calendar_date,6111,0,0,True,,,calendar_date,2010-01-01,2026-09-24,
+adj_factors,51585,"security_id, ex_date",51585,0,0,True,,,ex_date,2010-01-06,2026-09-24,
+industry,744113,"security_id, snap_date",744113,0,0,True,,,snap_date,2010-01-29,2026-09-24,11111
+index_daily,28106,"baostock_code, trade_date",28106,0,0,True,,,trade_date,2010-01-04,2026-09-24,
+etf_daily,41342,"symbol, trade_date",41342,0,0,True,,,trade_date,2010-01-04,2026-09-24,

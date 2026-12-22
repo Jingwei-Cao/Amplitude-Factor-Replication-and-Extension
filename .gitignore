@@ -1,0 +1,26 @@
+# 操作系统和编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+
+# Python 和 Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mplconfig/
+.ipython/
+
+# 虚拟环境和本地配置
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# 行情数据库及临时文件
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/

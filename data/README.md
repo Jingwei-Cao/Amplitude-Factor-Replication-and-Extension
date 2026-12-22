@@ -1,0 +1,1 @@
+本项目读取 [noblechang/a-share-data 发布的 FREE_DATA_v0 快照](https://github.com/noblechang/a-share-data/releases/tag/FREE_DATA_v0)。Notebook 以只读方式打开 DuckDB 文件。查看已有图表无需下载数据库。
