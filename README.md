@@ -72,8 +72,8 @@ python -m pip install -r requirements.txt
 | 路径 | 内容 |
 | --- | --- |
 | [研究 Notebook](./振幅因子的隐藏结构的复现与扩展.ipynb) | 第 1 至 4 章复现研报，第 5 章检验样本外表现，第 6 章研究因子扩展。绘图和制表函数也在其中 |
-| [replication.toml](./replication.toml) | 样本日期、切割比例、回看窗口、费率和数据路径 |
-| [src/data.py](./src/data.py) | 行情读取、股票池、调仓日历与持有期收益 |
+| [replication.toml](./replication.toml) | 样本日期、切割比例、回看窗口、费率和数据路径等参数设置 |
+| [src/data.py](./src/data.py) | 行情读取、股票池构建、调仓日历构建与持有期收益计算 |
 | [src/factors.py](./src/factors.py) | 因子构造、扩展与行业风格中性化 |
 | [src/metrics.py](./src/metrics.py) | IC、分组组合和绩效统计 |
 | [src/execution.py](./src/execution.py) | 开盘交易限制下的多头账户模拟 |
